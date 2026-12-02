@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Русская кухня</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ec;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #9e1515, #c72b22);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 5px solid #d5a33b;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+.intro {
+    text-align: center;
+    padding: 30px 20px;
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.section-title {
+    text-align: center;
+    color: #a51d1d;
+    margin: 20px 0 30px;
+    font-size: 30px;
+}
+
+.recipes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    color: #a51d1d;
+    margin-bottom: 12px;
+    font-size: 23px;
+}
+
+.card p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #a51d1d;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #d5a33b;
+    color: #333;
+}
+
+.details {
+    display: none;
+    padding: 15px;
+    background: #fff4df;
+}
+
+details {
+    margin: 12px 0;
+    padding: 10px;
+    background: white;
+    border-radius: 6px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #a51d1d;
+}
+
+details p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+footer {
+    background: #9e1515;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 5px solid #d5a33b;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🇷🇺 Русская кухня 🇷🇺</h1>
+    <p>Вкусные и традиционные русские блюда</p>
+</header>
+
+<section class="intro">
+    <h2>Добро пожаловать!</h2>
+    <p>
+        Русская кухня очень вкусная и разнообразная.
+        В ней есть супы, блины, пироги и другие интересные блюда.
+        Здесь вы можете узнать о традиционных русских рецептах
+        и научиться их готовить.
+    </p>
+</section>
+
+<h2 class="section-title">Традиционные русские рецепты</h2>
+
+<section class="recipes">
+
+<!-- БОРЩ -->
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"
+         alt="Борщ">
+
+    <div class="card-content">
+        <h3>Борщ</h3>
+        <p>Борщ — известный суп со свёклой, капустой и картофелем.</p>
+        <button onclick="showRecipe(0)">Открыть рецепт</button>
+    </div>
+
+    <div class="details">
+        <details>
+            <summary>История блюда</summary>
+            <p>Борщ известен во многих странах Восточной Европы. Он часто готовится для всей семьи.</p>
+        </details>
+
+        <details>
+            <summary>Ингредиенты</summary>
+            <p>Мясо, свёкла, картофель, капуста, морковь, лук, томатная паста и соль.</p>
+        </details>
+
+        <details>
+            <summary>Как приготовить?</summary>
+            <p>Сначала сварите мясо. Нарежьте овощи. Добавьте картофель и капусту в суп. Обжарьте свёклу, морковь и лук. Добавьте их в кастрюлю и варите до готовности.</p>
+        </details>
+
+        <details>
+            <summary>Интересный факт</summary>
+            <p>Борщ часто подают со сметаной и свежей зеленью.</p>
+        </details>
+    </div>
+</div>
+
+<!-- БЛИНЫ -->
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=800"
+         alt="Блины">
+
+    <div class="card-content">
+        <h3>Блины</h3>
+        <p>Блины — тонкие и вкусные лепёшки из теста.</p>
+        <button onclick="showRecipe(1)">Открыть рецепт</button>
+    </div>
+
+    <div class="details">
+        <details>
+            <summary>История блюда</summary>
+            <p>Блины — одно из самых известных блюд русской кухни. Их часто готовят на праздник Масленица.</p>
+        </details>
+
+        <details>
+            <summary>Ингредиенты</summary>
+            <p>500 мл молока, 2 яйца, 200 г муки, сахар, соль и масло.</p>
+        </details>
+
+        <details>
+            <summary>Как приготовить?</summary>
+            <p>Смешайте молоко, яйца, муку, сахар и соль. Хорошо перемешайте тесто. Налейте немного теста на горячую сковороду. Обжарьте блины с двух сторон.</p>
+        </details>
+
+        <details>
+            <summary>Интересный факт</summary>
+            <p>Блины можно есть с мёдом, вареньем или сыром.</p>
+        </details>
+    </div>
+</div>
+
+<!-- ПЕЛЬМЕНИ -->
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1587740908075-9e245070dfaa?w=800"
+         alt="Пельмени">
+
+    <div class="card-content">
+        <h3>Пельмени</h3>
+        <p>Пельмени — маленькие кусочки теста с мясной начинкой.</p>
+        <button onclick="showRecipe(2)">Открыть рецепт</button>
+    </div>
+
+    <div class="details">
+        <details>
+            <summary>История блюда</summary>
+            <p>Пельмени очень популярны в России. Их часто готовят дома всей семьёй.</p>
+        </details>
+
+        <details>
+            <summary>Ингредиенты</summary>
+            <p>300 г муки, 150 мл воды, 1 яйцо, 250 г фарша, лук и соль.</p>
+        </details>
+
+        <details>
+            <summary>Как приготовить?</summary>
+            <p>Сделайте тесто из муки, воды и яйца. Приготовьте начинку из фарша и лука. Положите немного начинки в тесто и закройте края. Варите пельмени в кипящей воде до готовности.</p>
+        </details>
+
+        <details>
+            <summary>Интересный факт</summary>
+            <p>Пельмени часто подают со сметаной.</p>
+        </details>
+    </div>
+</div>
+
+<!-- ОКРОШКА -->
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"
+         alt="Окрошка">
+
+    <div class="card-content">
+        <h3>Окрошка</h3>
+        <p>Окрошка — холодный суп с овощами и зеленью.</p>
+        <button onclick="showRecipe(3)">Открыть рецепт</button>
+    </div>
+
+    <div class="details">
+        <details>
+            <summary>История блюда</summary>
+            <p>Окрошку часто готовят летом, когда на улице жарко.</p>
+        </details>
+
+        <details>
+            <summary>Ингредиенты</summary>
+            <p>Картофель, яйца, огурец, редис, зелёный лук, укроп и квас.</p>
+        </details>
+
+        <details>
+            <summary>Как приготовить?</summary>
+            <p>Сварите картофель и яйца. Нарежьте все продукты маленькими кусочками. Добавьте зелень и квас. Хорошо перемешайте.</p>
+        </details>
+
+        <details>
+            <summary>Интересный факт</summary>
+            <p>Окрошка — традиционное летнее блюдо.</p>
+        </details>
+    </div>
+</div>
+
+<!-- СЫРНИКИ -->
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+         alt="Сырники">
+
+    <div class="card-content">
+        <h3>Сырники</h3>
+        <p>Сырники — небольшие сладкие лепёшки из творога.</p>
+        <button onclick="showRecipe(4)">Открыть рецепт</button>
+    </div>
+
+    <div class="details">
+        <details>
+            <summary>История блюда</summary>
+            <p>Сырники давно готовят в русских семьях на завтрак.</p>
+        </details>
+
+        <details>
+            <summary>Ингредиенты</summary>
+            <p>Творог, яйцо, мука, сахар, соль и масло.</p>
+        </details>
+
+        <details>
+            <summary>Как приготовить?</summary>
+            <p>Смешайте творог, яйцо, муку и сахар. Сделайте небольшие лепёшки. Обжарьте их на сковороде до золотистого цвета.</p>
+        </details>
+
+        <details>
+            <summary>Интересный факт</summary>
+            <p>Сырники часто едят со сметаной или вареньем.</p>
+        </details>
+    </div>
+</div>
+
+<!-- РУССКИЙ ПИРОГ -->
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800"
+         alt="Русский пирог">
+
+    <div class="card-content">
+        <h3>Русский пирог</h3>
+        <p>Пирог — вкусная выпечка с разными начинками.</p>
+        <button onclick="showRecipe(5)">Открыть рецепт</button>
+    </div>
+
+    <div class="details">
+        <details>
+            <summary>История блюда</summary>
+            <p>Пироги занимают важное место в русской кухне. Их готовят на праздники и семейные встречи.</p>
+        </details>
+
+        <details>
+            <summary>Ингредиенты</summary>
+            <p>Мука, яйца, молоко, сахар, яблоки и масло.</p>
+        </details>
+
+        <details>
+            <summary>Как приготовить?</summary>
+            <p>Смешайте муку, яйца, молоко, сахар и масло. Добавьте нарезанные яблоки. Переложите тесто в форму и выпекайте до готовности.</p>
+        </details>
+
+        <details>
+            <summary>Интересный факт</summary>
+            <p>Русские пироги могут быть сладкими и солёными.</p>
+        </details>
+    </div>
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 Русская кухня</p>
+    <p>Приятного аппетита!</p>
+</footer>
+
+<script>
+function showRecipe(number) {
+    let cards = document.querySelectorAll(".details");
+
+    if (cards[number].style.display === "block") {
+        cards[number].style.display = "none";
+    } else {
+        cards[number].style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
